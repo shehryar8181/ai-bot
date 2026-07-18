@@ -17,8 +17,12 @@ const inter = localFont({
 });
 
 export const metadata = {
-  title: "AI Bot for NCLEX Prep",
-  description: "AI Bot for NCLEX Prep",
+  title: "Olivia — AI Bot for NCLEX Prep",
+  description: "Olivia — your AI tutor for NCLEX prep. Adaptive learning, practice tests, and clinical insights.",
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/apple-touch-icon.svg", type: "image/svg+xml" }],
+  },
 };
 
 export default function RootLayout({ children }) {
